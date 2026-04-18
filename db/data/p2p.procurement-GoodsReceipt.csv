@@ -1,0 +1,3 @@
+GRID,PO_POID,ReceivedQty,ReceivedDate,Status
+GR001,PO001,100,2026-04-05,Received
+GR002,PO002,200,2026-04-09,Received

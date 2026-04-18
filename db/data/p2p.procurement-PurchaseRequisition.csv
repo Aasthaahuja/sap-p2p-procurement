@@ -1,0 +1,4 @@
+PRID,Material_MaterialID,Quantity,RequestDate,Status
+PR001,M001,100,2026-04-01,Approved
+PR002,M002,200,2026-04-05,Approved
+PR003,M003,50,2026-04-10,Pending

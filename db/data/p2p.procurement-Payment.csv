@@ -1,0 +1,2 @@
+PaymentID,Invoice_InvoiceID,PaymentDate,Amount,Status
+PAY001,INV001,2026-04-10,25000.00,Completed
